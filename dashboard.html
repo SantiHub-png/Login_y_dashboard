@@ -3,82 +3,153 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dashboard | Panel Principal</title>
+    <title>EcoPanel | Gestión Profesional</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <main class="dashboard-page">
+    <div class="dashboard-container">
+        
         <aside class="sidebar">
-    <div>
-        <h2 class="sidebar-title">
-            <i class="fas fa-seedling header-icon"></i> EcoPanel
-        </h2>
-        <nav class="menu">
-            <a href="#">Inicio</a>
-            <a href="#">Mis Cultivos</a>
-            <a href="#">Sensores y Riego</a>
-            <a href="#">Configuración</a>
-        </nav>
-    </div>
-    <a class="logout-link" href="index.html">Cerrar Sesión</a>
-</aside>
-        <section class="dashboard-content">
-
-            <header class="dashboard-header">
-                <div>
-                    <h1>Te damos la Bienvenida, Santi!</h1>
-                    <p>Estado actual de tus huertas y zonas de cultivo automáticas
-                    </p>
+            <div class="sidebar-brand">
+                <h2><i class="fas fa-seedling header-icon"></i> EcoPanel</h2>
+            </div>
+            
+            <div class="user-profile-section">
+                <div class="avatar-container">
+                    <img src="https://api.dicebear.com/7.x/bottts-neutral/svg?seed=Santiago&backgroundColor=065f46" alt="Avatar Santiago" class="user-avatar">
                 </div>
-                <span class="user-badge">
-                    Cultivador Activo
-                </span>
+                <div class="user-profile-info">
+                    <span class="user-name">Santiago</span>
+                    <span class="user-role">Administrador <i class="fas fa-chevron-down text-muted"></i></span>
+                </div>
+            </div>
+
+            <div class="sidebar-menu-wrapper">
+                <div class="menu-category">
+                    <span class="category-title">Monitoreo</span>
+                    <nav class="menu">
+                        <a href="#" class="active"><i class="fas fa-chart-pie"></i> Inicio</a>
+                        <a href="#"><i class="fas fa-leaf"></i> Mis Cultivos</a>
+                        <a href="#"><i class="fas fa-tint"></i> Sensores y Riego</a>
+                    </nav>
+                </div>
+
+                <div class="menu-category">
+                    <span class="category-title">Administración</span>
+                    <nav class="menu">
+                        <a href="#"><i class="fas fa-boxes"></i> Inventario KITS</a>
+                        <a href="#"><i class="fas fa-users"></i> Colaboradores</a>
+                        <a href="#"><i class="fas fa-cog"></i> Configuración</a>
+                    </nav>
+                </div>
+            </div>
+
+            <a class="logout-link" href="index.html">
+                <i class="fas fa-sign-out-alt"></i> Cerrar Sesión
+            </a>
+        </aside>
+
+        <main class="main-layout">
+            
+            <header class="top-navbar">
+                <div class="search-bar-container">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" placeholder="Buscar cultivos, alertas, sensores o reportes...">
+                </div>
+                <div class="top-navbar-actions">
+                    <button class="action-btn-blue"><i class="fas fa-plus"></i> Nueva Zona</button>
+                    <button class="action-btn-icon"><i class="far fa-bell"></i></button>
+                    <button class="action-btn-icon"><i class="far fa-envelope"></i></button>
+                </div>
             </header>
 
-            <section class="summary-cards">
+            <section class="dashboard-content">
+                
+                <div class="section-header">
+                    <div class="section-title-area">
+                        <h1>Panel General de Control</h1>
+                        <p><i class="fas fa-map-marker-alt"></i> Sector Hidropónico y Huertas Urbanas • <span class="text-link">Ver mapa de nodos</span></p>
+                    </div>
+                    <div class="section-badges">
+                        <span class="status-badge-open">SISTEMA ACTIVO</span>
+                    </div>
+                </div>
 
-                <article class="summary-card">
-                    <h3>Variedades</h3>
-                    <p class="summary-number">8</p>
-                    <span>Especies activas</span>
-                </article>
+                <nav class="horizontal-tabs">
+                    <a href="#" class="tab-item active">Resumen</a>
+                    <a href="#" class="tab-item">Sensores en Vivo</a>
+                    <a href="#" class="tab-item">Historial (Logs)</a>
+                    <a href="#" class="tab-item">Planificación</a>
+                    <nav class="tab-item">Alertas</nav>
+                </nav>
 
-                <article class="summary-card">
-                    <h3>Humedad promedio</h3>
-                    <p class="summary-number">64%</p>
-                    <span>Nivel Optimo</span>
-                </article>
+                <section class="metrics-grid">
+                    
+                    <div class="metric-circle-card">
+                        <div class="circle-progress-visual visual-species">
+                            <span class="circle-number">08</span>
+                        </div>
+                        <div class="metric-card-info">
+                            <h3>Variedades</h3>
+                            <span>Especies activas</span>
+                        </div>
+                    </div>
 
-                <article class="summary-card">
-                    <h3>Proximo riego</h3>
-                    <p class="summary-number">2h</p>
-                    <span>Automatizado</span>
-                </article>
+                    <div class="metric-circle-card">
+                        <div class="circle-progress-visual visual-humidity">
+                            <span class="circle-number">64%</span>
+                        </div>
+                        <div class="metric-card-info">
+                            <h3>Humedad Promedio</h3>
+                            <span>Estado: Óptimo</span>
+                        </div>
+                    </div>
 
-            </section>
+                    <div class="metric-circle-card">
+                        <div class="circle-progress-visual visual-riego">
+                            <span class="circle-number">2h</span>
+                        </div>
+                        <div class="metric-card-info">
+                            <h3>Próximo Riego</h3>
+                            <span>Cronograma Automático</span>
+                        </div>
+                    </div>
 
-            <section class="activity-panel">
-                <h2>Bitácora de campo reciente</h2>
-                <div class="activity-list">
-                    <article class="activity-item">
-                        <strong>Riego automático ejecutado</strong>
-                        <p>Se activaron los aspersores en la zona A (tomate y albahaca).</p>
-                    </article>
+                </section>
 
-                    <article class="activity-item">
-                        <strong>Alerta de cosecha</strong>
-                        <p>Los brotes de lechuga francesa alcanzaron su tiempo óptimo de maduración.</p>
-                    </article>
+                <div class="two-column-grid">
+                    <section class="activity-panel chart-mock-panel">
+                        <h2>Rendimiento de Humedad de Suelo (Últimos 7 días)</h2>
+                        <div class="chart-placeholder">
+                            <div class="bar-chart-mock">
+                                <div class="chart-bar" style="height: 60%"><span>L</span></div>
+                                <div class="chart-bar" style="height: 45%"><span>M</span></div>
+                                <div class="chart-bar" style="height: 75%"><span>M</span></div>
+                                <div class="chart-bar active" style="height: 90%"><span>J</span></div>
+                                <div class="chart-bar" style="height: 55%"><span>V</span></div>
+                                <div class="chart-bar" style="height: 65%"><span>S</span></div>
+                                <div class="chart-bar" style="height: 40%"><span>D</span></div>
+                            </div>
+                        </div>
+                    </section>
 
-                    <article class="activity-item">
-                        <strong>Sensor calibrado</strong>
-                        <p> Se actualizó el umbral de pH en el sustrato del sector hidropónico.</p>
-                    </article>
+                    <section class="activity-panel">
+                        <h2>Bitácora de Campo Reciente</h2>
+                        <div class="activity-list">
+                            <article class="activity-item">
+                                <strong>Riego Automático Ejecutado</strong>
+                                <p>Se activaron los aspersores en la Zona A (Tomates y Albahaca).</p>
+                            </article>
+                            <article class="activity-item">
+                                <strong>Alerta de Cosecha</strong>
+                                <p>Los brotes de lechuga francesa alcanzaron su tiempo óptimo de maduración.</p>
+                            </article>
+                        </div>
+                    </section>
                 </div>
 
             </section>
-
-        </section>
-    </main>
+        </main>
+    </div>
 </body>
 </html>
