@@ -1,4 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css');
+
 
 /* Reset de estilos correcto */
 * {
@@ -308,4 +310,22 @@ button:active {
     margin-top: 4px;
     color: var(--text-muted);
     font-size: 14px;
+}
+
+
+/* --- CORRECCIÓN DEL TÍTULO Y EL ICONO --- */
+.sidebar-title {
+    display: flex;      
+    align-items: center;
+    gap: 12px;           
+    margin-bottom: 32px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.header-icon {
+    font-size: 26px;     
+    color: #e0f0e9;       
+    display: inline-block;
 }
